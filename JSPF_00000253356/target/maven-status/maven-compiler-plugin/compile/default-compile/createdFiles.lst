@@ -1,0 +1,5 @@
+org/itson/jspf_00000253356/resources/JakartaEE11Resource.class
+controlador/AuthFilter.class
+controlador/UploadServlet.class
+org/itson/jspf_00000253356/JakartaRestConfiguration.class
+controlador/LoginServlet.class
